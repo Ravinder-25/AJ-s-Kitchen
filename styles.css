@@ -1833,3 +1833,66 @@ footer{
   border-top:1px solid rgba(43,33,24,0.1);
 }
 footer strong{color:var(--ink); font-family:'Playfair Display', 'Fraunces', serif; font-weight:600; font-style:italic;}
+/* ---------- ORDER ONLINE / UI POLISH ---------- */
+.nav-right{
+  display:flex;
+  align-items:center;
+  gap:30px;
+}
+.nav-order{
+  display:inline-flex;
+  align-items:center;
+  padding:9px 18px;
+  background:var(--accent);
+  color:var(--ink);
+  font-size:0.85rem;
+  font-weight:700;
+  letter-spacing:0.02em;
+  border-radius:999px;
+  white-space:nowrap;
+  box-shadow:0 4px 12px rgba(226,161,61,0.35);
+  transition:transform 0.2s ease, background 0.2s ease;
+}
+.nav-order:hover{background:#d8932b; transform:translateY(-1px);}
+@media(max-width:720px){
+  .nav-right{gap:12px;}
+  .nav-order{padding:8px 14px; font-size:0.8rem;}
+}
+@media(max-width:480px){
+  header.nav{padding-left:18px; padding-right:18px;}
+  .nav-mark span{display:none;}
+}
+
+.btn-accent{
+  background:var(--accent);
+  color:var(--ink);
+  box-shadow:0 6px 16px rgba(226,161,61,0.35);
+}
+.btn-accent:hover{background:#d8932b;}
+
+/* make the order notice stand out more */
+.hero-notice{
+  border-left:4px solid var(--accent);
+}
+
+/* visible keyboard focus everywhere */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible{
+  outline:2px solid var(--ink);
+  outline-offset:3px;
+  border-radius:2px;
+}
+
+/* underline contact links on hover so they read as links */
+.info-block a{
+  text-decoration:underline;
+  text-decoration-color:rgba(43,33,24,0.3);
+  text-underline-offset:3px;
+  transition:text-decoration-color 0.2s ease;
+}
+.info-block a:hover{text-decoration-color:var(--ink);}
+
+@media (prefers-reduced-motion: reduce){
+  .btn:hover, .nav-order:hover{transform:none;}
+}

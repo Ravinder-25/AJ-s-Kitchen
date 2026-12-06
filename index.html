@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>AJ's Kitchen</title>
-<meta name="description" content="AJ`s Kitchen is a friendly builders café inside Selco Builders Warehouse in Nottingham, serving fresh breakfasts, hot meals, sandwiches, and drinks. Open mon-fri 7:30-13:30.">
+<meta name="description" content="AJ`s Kitchen is a friendly builders café inside Selco Builders Warehouse in Nottingham, serving fresh breakfasts, hot meals, sandwiches, and drinks. Open Mon-Fri 7:30-14:00. Order online for takeaway and local delivery.">
 
 <link rel="icon" href="logo_black.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -66,15 +66,18 @@
     <img src="logo_black.png" alt="AJ's Kitchen logo" class="nav-mark-logo">
     <span>AJ's Kitchen</span>
   </a>
-  <nav class="links" id="navLinks">
-    <a href="#menu">Menu</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#reviews">Reviews</a>
-    <a href="#visit">Visit</a>
-  </nav>
-  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
+  <div class="nav-right">
+    <nav class="links" id="navLinks">
+      <a href="#menu" data-track="navigation_interaction" data-track-category="Navigation" data-track-label="Nav: Menu">Menu</a>
+      <a href="#gallery" data-track="navigation_interaction" data-track-category="Navigation" data-track-label="Nav: Gallery">Gallery</a>
+      <a href="#reviews" data-track="navigation_interaction" data-track-category="Navigation" data-track-label="Nav: Reviews">Reviews</a>
+      <a href="#visit" data-track="navigation_interaction" data-track-category="Navigation" data-track-label="Nav: Visit">Visit</a>
+    </nav>
+    <a href="https://online.skytab.com/4cb41994c7d31607c445dae82d013360" class="nav-order" target="_blank" rel="noopener" data-track="order_interaction" data-track-category="Order" data-track-label="Order Online (nav)">Order online</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </header>
 <div class="nav-backdrop" id="navBackdrop"></div>
 
@@ -90,11 +93,11 @@
       <p class="hero-tag">Fresh breakfasts, hot cobs, sandwiches, homemade favourites and quality tea and coffee, served inside Selco Builders Warehouse in Basford, Nottingham.</p>
 
       <div class="hero-cta">
-        <a href="#menu" id="seeMenuBtn" class="btn btn-primary">See the menu</a>
-        <a href="https://online.skytab.com/4cb41994c7d31607c445dae82d013360" id="OrderBtn" class="btn btn-primary" target="_blank" rel="noopener">Order Online</a>
-        <a href="#gallery" class="btn btn-outline">View gallery</a>
-        <a href="#reviews" class="btn btn-outline mobile-reviews-btn">See reviews</a>
-        <a href="#visit" class="btn btn-outline">Find us</a>
+        <a href="https://online.skytab.com/4cb41994c7d31607c445dae82d013360" id="OrderBtn" class="btn btn-accent" target="_blank" rel="noopener" data-track="order_interaction" data-track-category="Order" data-track-label="Order Online button">Order Online <span aria-hidden="true">&rarr;</span></a>
+        <a href="#menu" id="seeMenuBtn" class="btn btn-primary" data-track="menu_interaction" data-track-category="Menu" data-track-label="See the menu button">See the menu</a>
+        <a href="#gallery" class="btn btn-outline" data-track="navigation_interaction" data-track-category="Navigation" data-track-label="Hero: View gallery">View gallery</a>
+        <a href="#reviews" class="btn btn-outline mobile-reviews-btn" data-track="navigation_interaction" data-track-category="Navigation" data-track-label="Hero: See reviews">See reviews</a>
+        <a href="#visit" class="btn btn-outline" data-track="navigation_interaction" data-track-category="Navigation" data-track-label="Hero: Find us">Find us</a>
       </div>
     </div>
     <div class="hero-mark">
@@ -113,7 +116,7 @@
           <img src="cutlery.png" alt="Plate and cutlery illustration" class="hero-food-icon" />
         </div>
 
-        <aside class="review-note tilt-right" id="reviews"aria-label="Customer reviews from Google">
+        <aside class="review-note tilt-right" id="reviews" aria-label="Customer reviews from Google">
           <div class="review-note-head">
             <span class="review-note-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             <span class="review-note-source">Google Reviews</span>
@@ -130,15 +133,15 @@
           </blockquote>
 
           <div class="review-note-links">
-            <a href="https://share.google/76Bet7TsRkookdO6k" id="googleProfileLink" target="_blank" rel="noopener">See our Google reviews</a>
-            <a href="https://g.page/r/CaikE0WXwKaLEBM/review" id="leaveReviewLink" target="_blank" rel="noopener">Leave us a review</a>
+            <a href="https://share.google/76Bet7TsRkookdO6k" id="googleProfileLink" target="_blank" rel="noopener" data-track="review_interaction" data-track-category="Reviews" data-track-label="Google Business profile">See our Google reviews</a>
+            <a href="https://g.page/r/CaikE0WXwKaLEBM/review" id="leaveReviewLink" target="_blank" rel="noopener" data-track="review_interaction" data-track-category="Reviews" data-track-label="Leave a review">Leave us a review</a>
           </div>
         </aside>
       </div>
     </div>
     <div class="hero-notice">
       <span class="hero-notice-badge">New</span>
-      <p>You can now order online for takeaway and local delivery! <a href="https://online.skytab.com/4cb41994c7d31607c445dae82d013360" id="orderBannerLink" target="_blank" rel="noopener">Order now &rarr;</a></p>
+      <p>You can now order online for takeaway and local delivery! <a href="https://online.skytab.com/4cb41994c7d31607c445dae82d013360" id="orderBannerLink" target="_blank" rel="noopener" data-track="order_interaction" data-track-category="Order" data-track-label="Order now (hero notice)">Order now &rarr;</a></p>
     </div>
   </div>
   <span class="scroll-cue">Scroll</span>
@@ -424,7 +427,6 @@
               <li>Red Bull</li>
             </ul>
           </div>
-          </div>
         </div>
       </details>
       </div>
@@ -508,7 +510,7 @@
         </svg>
         <div>
           <strong>Email</strong>
-          <p><a href="mailto:andrea@ajskitchennottingham.co.uk">andrea@ajskitchennottingham.co.uk</a></p>
+          <p><a href="mailto:andrea@ajskitchennottingham.co.uk" data-track="contact_interaction" data-track-category="Contact" data-track-label="Email">andrea@ajskitchennottingham.co.uk</a></p>
         </div>
       </div>
 
@@ -521,9 +523,7 @@
         <div>
           <strong>WhatsApp</strong>
           <p>
-            <a href="https://wa.me/07414681942" target="_blank" rel="noopener">
-              07414681942
-            </a>
+            <a href="https://wa.me/447414681942" target="_blank" rel="noopener" data-track="contact_interaction" data-track-category="Contact" data-track-label="WhatsApp">07414 681942</a>
           </p>
         </div>
       </div>
@@ -536,7 +536,7 @@
         </svg>
         <div>
           <strong>Instagram</strong>
-          <p><a href="https://www.instagram.com/ajskitchennottingham?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" id="instagramLink" target="_blank" rel="noopener">@ajskitchennottingham</a></p>
+          <p><a href="https://www.instagram.com/ajskitchennottingham?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" id="instagramLink" target="_blank" rel="noopener" data-track="social_interaction" data-track-category="Social" data-track-label="Instagram">@ajskitchennottingham</a></p>
         </div>
       </div>
 
@@ -547,7 +547,7 @@
         </svg>
         <div>
           <strong>Google</strong>
-          <p><a href="https://share.google/76Bet7TsRkookdO6k" id="googleProfileLinkVisit" target="_blank" rel="noopener">View our Google profile</a></p>
+          <p><a href="https://share.google/76Bet7TsRkookdO6k" id="googleProfileLinkVisit" target="_blank" rel="noopener" data-track="review_interaction" data-track-category="Reviews" data-track-label="Google Business profile (visit section)">View our Google profile</a></p>
         </div>
       </div>
 
@@ -560,7 +560,7 @@
         </svg>
         <div>
           <strong>Selco Website</strong>
-          <p><a href="https://www.selcobw.com/">https://www.selcobw.com</a></p>
+          <p><a href="https://www.selcobw.com/" target="_blank" rel="noopener" data-track="outbound_interaction" data-track-category="Outbound" data-track-label="Selco website">selcobw.com</a></p>
         </div>
       </div>
     </div>
@@ -647,85 +647,18 @@
     });
   });
 
-  // Menu interaction: also fires when the hero "See the menu" button is clicked
-  const seeMenuBtn = document.getElementById('seeMenuBtn');
-  if (seeMenuBtn) {
-    seeMenuBtn.addEventListener('click', () => {
-      trackEvent('menu_interaction', {
-        event_category: 'Menu',
-        event_label: 'See the menu button',
-        action: 'click'
-      });
+  // Click tracking: any element with data-track="event_name" sends a GA event.
+  // Optional: data-track-category, data-track-label, data-track-action (defaults to "click").
+  // To track something new, just add these attributes to it in the HTML.
+  document.addEventListener('click', (e) => {
+    const el = e.target.closest('[data-track]');
+    if (!el) return;
+    trackEvent(el.dataset.track, {
+      event_category: el.dataset.trackCategory || 'General',
+      event_label: el.dataset.trackLabel || el.textContent.trim(),
+      action: el.dataset.trackAction || 'click'
     });
-  }
-
-  // Order interaction: fires when the Order Online button is clicked
-  const orderBtn = document.getElementById('OrderBtn');
-  if (orderBtn) {
-    orderBtn.addEventListener('click', () => {
-      trackEvent('order_interaction', {
-        event_category: 'Order',
-        event_label: 'Order Online button',
-        action: 'click'
-      });
-    });
-  }
-
-  // Order interaction: fires when the "Order now" link in the hero notice is clicked
-  const orderBannerLink = document.getElementById('orderBannerLink');
-  if (orderBannerLink) {
-    orderBannerLink.addEventListener('click', () => {
-      trackEvent('order_interaction', {
-        event_category: 'Order',
-        event_label: 'Order now (hero notice)',
-        action: 'click'
-      });
-    });
-  }
-
-  // Social interaction: fires when the Instagram link is clicked
-  const instagramLink = document.getElementById('instagramLink');
-  if (instagramLink) {
-    instagramLink.addEventListener('click', () => {
-      trackEvent('social_interaction', {
-        event_category: 'Social',
-        event_label: 'Instagram',
-        action: 'click'
-      });
-    });
-  }
-
-  // Review interaction: fires when the Google Business profile or review links are clicked
-  const googleProfileLink = document.getElementById('googleProfileLink');
-  if (googleProfileLink) {
-    googleProfileLink.addEventListener('click', () => {
-      trackEvent('review_interaction', {
-        event_category: 'Reviews',
-        event_label: 'Google Business profile',
-        action: 'click'
-      });
-    });
-  }
-  const leaveReviewLink = document.getElementById('leaveReviewLink');
-  if (leaveReviewLink) {
-    leaveReviewLink.addEventListener('click', () => {
-      trackEvent('review_interaction', {
-        event_category: 'Reviews',
-        event_label: 'Leave a review',
-        action: 'click'
-      });
-    });
-  }
-  const googleProfileLinkVisit = document.getElementById('googleProfileLinkVisit');
-  if (googleProfileLinkVisit) {
-    googleProfileLinkVisit.addEventListener('click', () => {
-      trackEvent('review_interaction', {
-        event_category: 'Reviews',
-        event_label: 'Google Business profile (visit section)',
-        action: 'click'
-      });
-    });
-  }
+  });
 
   // Menu photo shortcuts: close all sections, open the chosen one, scroll to its menu group
   document.querySelectorAll('.menu-jump').forEach((btn) => {
